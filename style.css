@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Estilo Cabeçalho */
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 40px;
+    gap: 20px;
+}
+
+.cabecalho p {
+    font-size: 14px;
+}
+
+/* conteúdo da FAQ */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px 40px 20px;
+}
+
+/* Primeira Sessão */
+.section1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+
+}
+
+/*Lista da Sessão*/
+.section1 ol {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
+}
+
+.section1 a {
+    text-decoration: none;
+    color: #4E80EE ;
+}
+
+
+hr {
+width: 35%;
+  border: 0;
+  border-top: 2px solid #cecece;
+  margin: 10px auto;
+
+
+}
+
+/* Segunda Sessão */
+.section2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 40px;
+
+}
+
+.section2 ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.section2 a {
+    text-decoration: none;
+    color: #4E80EE ;
+}
+
+
+/* Rodapé */
+.author-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border-top: 1px solid #cecece;
+    margin-top: 40px;
+}   
